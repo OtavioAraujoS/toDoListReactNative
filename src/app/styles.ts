@@ -1,0 +1,73 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#F5F5F5",
+    paddingTop: 60,
+    paddingHorizontal: 20,
+  },
+  title: {
+    fontSize: 28,
+    fontWeight: "bold",
+    color: "#333",
+    marginBottom: 20,
+  },
+  taskContainer: {
+    backgroundColor: "#FFF",
+    padding: 15,
+    borderRadius: 10,
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: 10,
+    elevation: 2,
+    shadowColor: "#000",
+    shadowOpacity: 0.1,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  taskText: {
+    fontSize: 16,
+    color: "#333",
+    maxWidth: "85%",
+  },
+  deleteButton: {
+    color: "#FF5C5C",
+    fontWeight: "bold",
+    fontSize: 18,
+  },
+  inputContainer: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    marginBottom: 30,
+    marginTop: 10,
+  },
+  input: {
+    backgroundColor: "#FFF",
+    flex: 1,
+    height: 50,
+    borderRadius: 25,
+    paddingHorizontal: 20,
+    fontSize: 16,
+    elevation: 2,
+    shadowColor: "#000",
+    shadowOpacity: 0.1,
+    shadowOffset: { width: 0, height: 2 },
+  },
+  addButton: {
+    backgroundColor: "#4A90E2",
+    width: 50,
+    height: 50,
+    borderRadius: 25,
+    justifyContent: "center",
+    alignItems: "center",
+    marginLeft: 15,
+    elevation: 2,
+  },
+  addButtonText: {
+    color: "#FFF",
+    fontSize: 24,
+    fontWeight: "bold",
+  },
+});
